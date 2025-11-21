@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width: 350px;
+    border: solid 3.5px black;
+    padding: 40px 40px 20px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    position: relative;
+    background: white;
+   
+}
+.card img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.card h2{
+    text-align: end;
+    margin-top: 6px;
+
+
+}
+ .card button{
+    position: absolute;
+    bottom: 20px;   
+    left: 40px;     
+  cursor: pointer;
+     background: none;
+    border: none;
+ }
+
+ .card button i {
+    font-size: 25px;
+    color: red;
+}
+
+.bigHeart{
+     position:absolute;
+    bottom: 60px; /* thoda upar button se */
+    left: 40px;   /* button ke upar align */
+    top: 50%;
+    font-size: 50px;
+    color: red;
+    opacity: 0;
+    transform: translateY(0) scale(0.5);
+    transition: transform 0.6s ease-out, opacity 0.6s ease-out;
+    pointer-events: none; /* click pass through */
+
+}
+.showHeart{
+    /* transform: translate(-50%, -50%) scale(1); */
+
+    opacity:1;
+    transform: translateY(-50%,-150px) scale(1.2);
+}
